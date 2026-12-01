@@ -1,5 +1,10 @@
 # @tinify-dev/mcp
 
+**Tinify is now Smally.** For new installs, use [Smally MCP](https://smally.app/mcp) or [`@stianlarsen/smally-mcp`](https://www.npmjs.com/package/@stianlarsen/smally-mcp). The hosted endpoint is `https://api.smally.app/mcp`. If you use hosted OAuth, add Smally as a new connection, authorize it, and verify `get_usage` before removing the old connection.
+
+<details>
+<summary>Historical Tinify instructions for existing installations</summary>
+
 MCP (Model Context Protocol) server for the [Tinify.dev](https://tinify.dev/developers) image API. Lets ChatGPT, Claude, Cursor, and other MCP clients compress, resize, crop, and convert images — with honest results.
 
 ```text
@@ -198,3 +203,5 @@ TINIFY_API_KEY = "tnf_live_..."
 ```
 
 More: https://tinify.dev/mcp
+
+</details>
